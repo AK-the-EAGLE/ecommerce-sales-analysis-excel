@@ -1,0 +1,601 @@
+﻿Customer_ID,Customer_Name,Customer_Segment,City,State,Acquisition_Channel
+C0001,Customer 0001,Retail,Bengaluru,Karnataka,Marketplace
+C0002,Customer 0002,Retail,Mumbai,Maharashtra,Phone
+C0003,Customer 0003,Small Business,Bengaluru,Karnataka,Email
+C0004,Customer 0004,Retail,Jaipur,Rajasthan,Email
+C0005,Customer 0005,Retail,Bengaluru,Karnataka,Phone
+C0006,Customer 0006,Small Business,Kochi,Kerala,Email
+C0007,Customer 0007,Retail,Kochi,Kerala,App
+C0008,Customer 0008,Corporate,Mumbai,Maharashtra,Marketplace
+C0009,Customer 0009,Retail,Chennai,Tamil Nadu,App
+C0010,Customer 0010,Corporate,Delhi,Delhi,Phone
+C0011,Customer 0011,Corporate,Mumbai,Maharashtra,Email
+C0012,,Corporate,Bengaluru,Karnataka,Email
+C0013,Customer 0013,Corporate,Delhi,Delhi,Marketplace
+C0014,Customer 0014,Small Business,Chennai,Tamil Nadu,App
+C0015,Customer 0015,Retail,Kochi,Kerala,App
+C0016,Customer 0016,Small Business,Bengaluru,Karnataka,Marketplace
+C0017,Customer 0017,Small Business,Delhi,Delhi,Phone
+C0018,Customer 0018,Retail,Bengaluru,Karnataka,Phone
+C0019,Customer 0019,Retail,Pune,Maharashtra,Phone
+C0020,Customer 0020,Corporate,Bengaluru,Karnataka,Marketplace
+C0021,Customer 0021,Small Business,Kolkata,West Bengal,Marketplace
+C0022,Customer 0022,Corporate,Hyderabad,Telangana,Marketplace
+C0023,Customer 0023,Small Business,Mumbai,Maharashtra,Marketplace
+C0024,Customer 0024,Small Business,Bengaluru,Karnataka,Phone
+C0025,Customer 0025,Small Business,Kochi,Kerala,Phone
+C0026,Customer 0026,Corporate,Hyderabad,Telangana,App
+C0027,Customer 0027,Small Business,Pune,Maharashtra,Phone
+C0028,Customer 0028,Retail,Delhi,Delhi,Phone
+C0029,Customer 0029,Corporate,Chennai,Tamil Nadu,App
+C0030,Customer 0030,Retail,Pune,Maharashtra,Phone
+C0031,Customer 0031,Retail,Delhi,Delhi,App
+C0032,Customer 0032,Small Business,Jaipur,Rajasthan,App
+C0033,Customer 0033,Corporate,Hyderabad,Telangana,Phone
+C0034,Customer 0034,Small Business,Mumbai,Maharashtra,Marketplace
+C0035,Customer 0035,Small Business,Jaipur,Rajasthan,App
+C0036,Customer 0036,Retail,Delhi,Delhi,Phone
+C0037,Customer 0037,Corporate,Kochi,Kerala,Email
+C0038,Customer 0038,Retail,Chennai,Tamil Nadu,Phone
+C0039,Customer 0039,Small Business,Hyderabad,Telangana,App
+C0040,Customer 0040,Corporate,Bengaluru,Karnataka,App
+C0041,Customer 0041,Small Business,Kolkata,West Bengal,Marketplace
+C0042,Customer 0042,Retail,Kochi,Kerala,Email
+C0043,Customer 0043,Corporate,Kochi,Kerala,Marketplace
+C0044,Customer 0044,Corporate,Bengaluru,Karnataka,App
+C0045,Customer 0045,Corporate,Hyderabad,Telangana,Email
+C0046,Customer 0046,Small Business,Pune,Maharashtra,Phone
+C0047,Customer 0047,Retail,Kochi,Kerala,Marketplace
+C0048,Customer 0048,Small Business,Kochi,Kerala,Phone
+C0049,Customer 0049,Corporate,Hyderabad,Telangana,Phone
+C0050,Customer 0050,Small Business,Kochi,Kerala,Email
+C0051,Customer 0051,corporate,Delhi,Delhi,Email
+C0052,Customer 0052,Corporate,Bengaluru,Karnataka,Marketplace
+C0053,Customer 0053,Retail,Mumbai,Maharashtra,Phone
+C0054,Customer 0054,Retail,Bengaluru,Karnataka,App
+C0055,Customer 0055,Small Business,Bengaluru,Karnataka,Phone
+C0056,Customer 0056,Small Business,Hyderabad,Telangana,App
+C0057,Customer 0057,Retail,Kochi,Kerala,Marketplace
+C0058,Customer 0058,Small Business,Kochi,Kerala,App
+C0059,Customer 0059,Small Business,Mumbai,Maharashtra,Phone
+C0060,Customer 0060,Corporate,Pune,Maharashtra,Marketplace
+C0061,Customer 0061,Small Business,Kolkata,West Bengal,App
+C0062,Customer 0062,Retail,Bengaluru,Karnataka,Phone
+C0063,Customer 0063,Corporate,Bengaluru,Karnataka,Email
+C0064,Customer 0064,Retail,Kochi,Kerala,Phone
+C0065,Customer 0065,Retail,Chennai,Tamil Nadu,Email
+C0066,Customer 0066,Retail,Mumbai,Maharashtra,Email
+C0067,Customer 0067,Retail,Delhi,Delhi,Phone
+C0068,Customer 0068,Small Business,Pune,Maharashtra,App
+C0069,Customer 0069,Small Business,Mumbai,Maharashtra,Phone
+C0070,Customer 0070,Retail,Kolkata,West Bengal,App
+C0071,Customer 0071,Retail,Jaipur,Rajasthan,Email
+C0072,Customer 0072,Small Business,Bengaluru,Karnataka,App
+C0073,Customer 0073,Corporate,Delhi,Delhi,App
+C0074,Customer 0074,Small Business,Kolkata,West Bengal,Email
+C0075,Customer 0075,Retail,Bengaluru,Karnataka,App
+C0076,Customer 0076,Retail,Delhi,Delhi,Phone
+C0077,Customer 0077,Retail,Mumbai,Maharashtra,App
+C0078,Customer 0078,Corporate,Hyderabad,Telangana,Phone
+C0079,Customer 0079,Corporate,Pune,Maharashtra,Phone
+C0080,Customer 0080,Corporate,Bengaluru,Karnataka,Email
+C0081,Customer 0081,Small Business,Chennai,Tamil Nadu,Email
+C0082,Customer 0082,Retail,Bengaluru,Karnataka,Phone
+C0083,Customer 0083,Corporate,Jaipur,Rajasthan,App
+C0084,Customer 0084,Corporate,Mumbai,Maharashtra,Email
+C0085,Customer 0085,Corporate,Hyderabad,Telangana,Email
+C0086,Customer 0086,Corporate,Jaipur,Rajasthan,App
+C0087,Customer 0087,Corporate,Pune,Maharashtra,App
+C0088,Customer 0088,Retail,Hyderabad,Telangana,Marketplace
+C0089,,Retail,Mumbai,Maharashtra,Email
+C0090,Customer 0090,Retail,Delhi,Delhi,Email
+C0091,Customer 0091,Small Business,Kolkata,West Bengal,Phone
+C0092,Customer 0092,Small Business,Chennai,Tamil Nadu,Email
+C0093,Customer 0093,Retail,Hyderabad,Telangana,Email
+C0094,Customer 0094,Corporate,Mumbai,Maharashtra,Email
+C0095,Customer 0095,Small Business,Mumbai,Maharashtra,Email
+C0096,Customer 0096,Corporate,Bengaluru,Karnataka,Marketplace
+C0097,Customer 0097,Retail,Pune,Maharashtra,Marketplace
+C0098,Customer 0098,Corporate,Mumbai,Maharashtra,App
+C0099,Customer 0099,Small Business,Hyderabad,Telangana,Marketplace
+C0100,Customer 0100,Corporate,Kolkata,West Bengal,Email
+C0101,Customer 0101,Corporate,Chennai,Tamil Nadu,Email
+C0102,Customer 0102,Small Business,Bengaluru,Karnataka,Phone
+C0103,Customer 0103,Corporate,Kochi,Kerala,Phone
+C0104,Customer 0104,Retail,Delhi,Delhi,Phone
+C0105,Customer 0105,Corporate,Delhi,Delhi,Phone
+C0106,Customer 0106,Small Business,Kolkata,West Bengal,Marketplace
+C0107,Customer 0107,Retail,Kochi,Kerala,Marketplace
+C0108,Customer 0108,Retail,Bengaluru,Karnataka,Marketplace
+C0109,Customer 0109,Retail,Bengaluru,Karnataka,Phone
+C0110,Customer 0110,Corporate,Pune,Maharashtra,Phone
+C0111,Customer 0111,Retail,Delhi,Delhi,Marketplace
+C0112,Customer 0112,Corporate,Kochi,Kerala,Marketplace
+C0113,Customer 0113,Retail,Chennai,Tamil Nadu,App
+C0114,Customer 0114,Retail,Pune,Maharashtra,Email
+C0115,Customer 0115,Retail,Delhi,Delhi,Marketplace
+C0116,Customer 0116,Small Business,Hyderabad,Telangana,App
+C0117,Customer 0117,Small Business,Kochi,Kerala,App
+C0118,Customer 0118,Retail,Kochi,Kerala,Email
+C0119,Customer 0119,Small Business,Bengaluru,Karnataka,Phone
+C0120,Customer 0120,Retail,Kochi,Kerala,Marketplace
+C0121,Customer 0121,Retail,Kochi,Kerala,App
+C0122,Customer 0122,Retail,Hyderabad,Telangana,Marketplace
+C0123,Customer 0123,Retail,Delhi,Delhi,Marketplace
+C0124,Customer 0124,Small Business,Mumbai,Maharashtra,Phone
+C0125,Customer 0125,Corporate,Bengaluru,Karnataka,App
+C0126,Customer 0126,Retail,Hyderabad,Telangana,Phone
+C0127,Customer 0127,Corporate,Hyderabad,Telangana,Email
+C0128,Customer 0128,Small Business,Hyderabad,Telangana,Marketplace
+C0129,Customer 0129,Small Business,Jaipur,Rajasthan,Phone
+C0130,Customer 0130,Retail,Pune,Maharashtra,Email
+C0131,Customer 0131,Retail,Jaipur,Rajasthan,App
+C0132,Customer 0132,Retail,Mumbai,Maharashtra,App
+C0133,Customer 0133,Corporate,Delhi,Delhi,Phone
+C0134,Customer 0134,Retail,Mumbai,Maharashtra,Phone
+C0135,Customer 0135,Corporate,Jaipur,Rajasthan,Marketplace
+C0136,Customer 0136,Corporate,Bengaluru,Karnataka,Marketplace
+C0137,Customer 0137,Corporate,Kochi,Kerala,Marketplace
+C0138,Customer 0138,Retail,Chennai,Tamil Nadu,Marketplace
+C0139,Customer 0139,Small Business,Hyderabad,Telangana,Marketplace
+C0140,Customer 0140,Retail,Chennai,Tamil Nadu,App
+C0141,Customer 0141,Small Business,Delhi,Delhi,Marketplace
+C0142,Customer 0142,Small Business,Jaipur,Rajasthan,Email
+C0143,Customer 0143,Small Business,Jaipur,Rajasthan,Phone
+C0144,Customer 0144,Retail,Pune,Maharashtra,App
+C0145,Customer 0145,Small Business,Chennai,Tamil Nadu,Phone
+C0146,Customer 0146,Corporate,Delhi,Delhi,Email
+C0147,Customer 0147,Small Business,Delhi,Delhi,Marketplace
+C0148,Customer 0148,Small Business,Bengaluru,Karnataka,Marketplace
+C0149,Customer 0149,Corporate,Kochi,Kerala,App
+C0150,Customer 0150,Corporate,Delhi,Delhi,Marketplace
+C0151,Customer 0151,Retail,Kochi,Kerala,Phone
+C0152,Customer 0152,Small Business,Jaipur,Rajasthan,App
+C0153,Customer 0153,Small Business,Hyderabad,Telangana,Marketplace
+C0154,Customer 0154,Small Business,Jaipur,Rajasthan,Email
+C0155,Customer 0155,Corporate,Pune,Maharashtra,Phone
+C0156,Customer 0156,Small Business,Jaipur,Rajasthan,Marketplace
+C0157,Customer 0157,Corporate,Kolkata,West Bengal,App
+C0158,Customer 0158,Small Business,Mumbai,Maharashtra,App
+C0159,Customer 0159,Small Business,Hyderabad,Telangana,Email
+C0160,Customer 0160,Small Business,Pune,Maharashtra,Marketplace
+C0161,Customer 0161,Retail,Bengaluru,Karnataka,Marketplace
+C0162,Customer 0162,Retail,Mumbai,Maharashtra,Phone
+C0163,Customer 0163,Retail,Chennai,Tamil Nadu,Phone
+C0164,Customer 0164,Small Business,Kolkata,West Bengal,Email
+C0165,Customer 0165,Corporate,Kolkata,West Bengal,Phone
+C0166,Customer 0166,Corporate,Jaipur,Rajasthan,App
+C0167,Customer 0167,Retail,Mumbai,Maharashtra,Email
+C0168,Customer 0168,Corporate,Bengaluru,Karnataka,Phone
+C0169,Customer 0169,Small Business,Hyderabad,Telangana,App
+C0170,Customer 0170,Small Business,Chennai,Tamil Nadu,Phone
+C0171,Customer 0171,Corporate,Bengaluru,Karnataka,Phone
+C0172,Customer 0172,Small Business,Kolkata,West Bengal,Marketplace
+C0173,Customer 0173,Small Business,Kolkata,West Bengal,App
+C0174,Customer 0174,Corporate,Kochi,Kerala,Phone
+C0175,Customer 0175,Corporate,Kolkata,West Bengal,Marketplace
+C0176,Customer 0176,Small Business,Mumbai,Maharashtra,Marketplace
+C0177,Customer 0177,Corporate,Kochi,Kerala,Phone
+C0178,Customer 0178,Corporate,Pune,Maharashtra,Email
+C0179,Customer 0179,Retail,Pune,Maharashtra,Marketplace
+C0180,Customer 0180,Corporate,Delhi,Delhi,Email
+C0181,Customer 0181,Retail,Hyderabad,Telangana,Phone
+C0182,Customer 0182,Small Business,Jaipur,Rajasthan,Phone
+C0183,Customer 0183,Retail,Mumbai,Maharashtra,App
+C0184,Customer 0184,Corporate,Jaipur,Rajasthan,App
+C0185,Customer 0185,Retail,Jaipur,Rajasthan,Phone
+C0186,Customer 0186,Corporate,Jaipur,Rajasthan,Email
+C0187,Customer 0187,Corporate,Jaipur,Rajasthan,Email
+C0188,Customer 0188,Corporate,Delhi,Delhi,App
+C0189,Customer 0189,Small Business,Jaipur,Rajasthan,Phone
+C0190,Customer 0190,Retail,Kolkata,West Bengal,Marketplace
+C0191,Customer 0191,Corporate,Jaipur,Rajasthan,Email
+C0192,Customer 0192,Corporate,Jaipur,Rajasthan,App
+C0193,Customer 0193,Corporate,Hyderabad,Telangana,Phone
+C0194,Customer 0194,Retail,Kochi,Kerala,App
+C0195,Customer 0195,Retail,Chennai,Tamil Nadu,App
+C0196,Customer 0196,Corporate,Hyderabad,Telangana,Phone
+C0197,Customer 0197,Corporate,Chennai,Tamil Nadu,App
+C0198,Customer 0198,Retail,Delhi,Delhi,App
+C0199,Customer 0199,Corporate,Delhi,Delhi,App
+C0200,Customer 0200,Corporate,Pune,Maharashtra,Marketplace
+C0201,Customer 0201,Corporate,Bengaluru,Karnataka,Email
+C0202,,Retail,Kochi,Kerala,Marketplace
+C0203,Customer 0203,Small Business,Mumbai,Maharashtra,Email
+C0204,Customer 0204,Retail,Chennai,Tamil Nadu,Phone
+C0205,Customer 0205,Retail,Mumbai,Maharashtra,Phone
+C0206,Customer 0206,Retail,Mumbai,Maharashtra,App
+C0207,Customer 0207,Small Business,Bengaluru,Karnataka,Phone
+C0208,Customer 0208,Small Business,Kolkata,West Bengal,Marketplace
+C0209,Customer 0209,Retail,Delhi,Delhi,Email
+C0210,Customer 0210,Corporate,Hyderabad,Telangana,Email
+C0211,Customer 0211,Corporate,Chennai,Tamil Nadu,App
+C0212,Customer 0212,Small Business,Jaipur,Rajasthan,Phone
+C0213,Customer 0213,Small Business,Bengaluru,Karnataka,Phone
+C0214,Customer 0214,Small Business,Bengaluru,Karnataka,Marketplace
+C0215,Customer 0215,Small Business,Bengaluru,Karnataka,Email
+C0216,Customer 0216,Small Business,Delhi,Delhi,App
+C0217,Customer 0217,Retail,Delhi,Delhi,Marketplace
+C0218,Customer 0218,Corporate,Chennai,Tamil Nadu,App
+C0219,Customer 0219,Corporate,Bengaluru,Karnataka,Marketplace
+C0220,Customer 0220,Small Business,Kolkata,West Bengal,Phone
+C0221,Customer 0221,Retail,Jaipur,Rajasthan,Marketplace
+C0222,Customer 0222,Corporate,Kochi,Kerala,App
+C0223,Customer 0223,Small Business,Jaipur,Rajasthan,Marketplace
+C0224,Customer 0224,Retail,Delhi,Delhi,Email
+C0225,Customer 0225,Corporate,Pune,Maharashtra,Phone
+C0226,Customer 0226,Small Business,Kolkata,West Bengal,App
+C0227,Customer 0227,Retail,Delhi,Delhi,App
+C0228,Customer 0228,Retail,Delhi,Delhi,App
+C0229,Customer 0229,Corporate,Mumbai,Maharashtra,Marketplace
+C0230,Customer 0230,Corporate,Delhi,Delhi,Marketplace
+C0231,Customer 0231,Retail,Kochi,Kerala,Phone
+C0232,Customer 0232,Retail,Bengaluru,Karnataka,App
+C0233,Customer 0233,Small Business,Kolkata,West Bengal,Phone
+C0234,Customer 0234,Small Business,Kolkata,West Bengal,App
+C0235,Customer 0235,Retail,Kolkata,West Bengal,Email
+C0236,Customer 0236,Retail,Pune,Maharashtra,App
+C0237,Customer 0237,Corporate,Mumbai,Maharashtra,Marketplace
+C0238,Customer 0238,Small Business,Kolkata,West Bengal,Marketplace
+C0239,Customer 0239,Small Business,Jaipur,Rajasthan,Marketplace
+C0240,Customer 0240,Small Business,Delhi,Delhi,App
+C0241,Customer 0241,Corporate,Pune,Maharashtra,Marketplace
+C0242,Customer 0242,Retail,Mumbai,Maharashtra,Phone
+C0243,Customer 0243,Retail,Delhi,Delhi,Phone
+C0244,Customer 0244,Retail,Mumbai,Maharashtra,App
+C0245,Customer 0245,Small Business,Pune,Maharashtra,Marketplace
+C0246,Customer 0246,Retail,Bengaluru,Karnataka,Marketplace
+C0247,Customer 0247,Corporate,Mumbai,Maharashtra,Phone
+C0248,Customer 0248,Retail,Pune,Maharashtra,Phone
+C0249,Customer 0249,Retail,Pune,Maharashtra,Email
+C0250,Customer 0250,Corporate,Kochi,Kerala,Phone
+C0251,Customer 0251,Retail,Kolkata,West Bengal,Email
+C0252,Customer 0252,Corporate,Pune,Maharashtra,App
+C0253,Customer 0253,Corporate,Kolkata,West Bengal,Phone
+C0254,Customer 0254,Corporate,Chennai,Tamil Nadu,App
+C0255,Customer 0255,Retail,Bengaluru,Karnataka,App
+C0256,Customer 0256,Retail,Kolkata,West Bengal,Email
+C0257,Customer 0257,Retail,Hyderabad,Telangana,Marketplace
+C0258,Customer 0258,Retail,Bengaluru,Karnataka,Email
+C0259,Customer 0259,Corporate,Kochi,Kerala,Phone
+C0260,Customer 0260,Corporate,Kochi,Kerala,App
+C0261,Customer 0261,Corporate,Kolkata,West Bengal,App
+C0262,Customer 0262,Small Business,Pune,Maharashtra,Email
+C0263,Customer 0263,Retail,Bengaluru,Karnataka,Phone
+C0264,Customer 0264,Small Business,Pune,Maharashtra,Email
+C0265,Customer 0265,Retail,Hyderabad,Telangana,Phone
+C0266,Customer 0266,Retail,Kochi,Kerala,Phone
+C0267,Customer 0267,Corporate,Chennai,Tamil Nadu,App
+C0268,Customer 0268,Corporate,Kolkata,West Bengal,Email
+C0269,Customer 0269,Corporate,Mumbai,Maharashtra,Marketplace
+C0270,Customer 0270,Retail,Kolkata,West Bengal,Phone
+C0271,Customer 0271,Small Business,Pune,Maharashtra,Phone
+C0272,Customer 0272,Retail,Jaipur,Rajasthan,Phone
+C0273,Customer 0273,Corporate,Hyderabad,Telangana,Phone
+C0274,Customer 0274,Retail,Bengaluru,Karnataka,Phone
+C0275,Customer 0275,Small Business,Pune,Maharashtra,Marketplace
+C0276,Customer 0276,Retail,Kolkata,West Bengal,App
+C0277,Customer 0277,Small Business,Pune,Maharashtra,App
+C0278,Customer 0278,Small Business,Pune,Maharashtra,App
+C0279,Customer 0279,Retail,Kolkata,West Bengal,Email
+C0280,Customer 0280,Small Business,Jaipur,Rajasthan,Marketplace
+C0281,Customer 0281,Retail,Pune,Maharashtra,Email
+C0282,Customer 0282,Small Business,Mumbai,Maharashtra,Email
+C0283,Customer 0283,Small Business,Pune,Maharashtra,Email
+C0284,Customer 0284,Corporate,Hyderabad,Telangana,App
+C0285,Customer 0285,Retail,Pune,Maharashtra,App
+C0286,Customer 0286,Retail,Kolkata,West Bengal,App
+C0287,Customer 0287,Corporate,Delhi,Delhi,Marketplace
+C0288,Customer 0288,Small Business,Delhi,Delhi,Email
+C0289,Customer 0289,Corporate,Hyderabad,Telangana,App
+C0290,Customer 0290,Corporate,Kolkata,West Bengal,App
+C0291,Customer 0291,Retail,Kochi,Kerala,App
+C0292,Customer 0292,Corporate,Bengaluru,Karnataka,Marketplace
+C0293,Customer 0293,Retail,Delhi,Delhi,App
+C0294,Customer 0294,Retail,Kochi,Kerala,App
+C0295,Customer 0295,Retail,Jaipur,Rajasthan,Phone
+C0296,Customer 0296,Corporate,Kochi,Kerala,App
+C0297,Customer 0297,Retail,Kolkata,West Bengal,Phone
+C0298,Customer 0298,Small Business,Pune,Maharashtra,Phone
+C0299,Customer 0299,Corporate,Pune,Maharashtra,App
+C0300,Customer 0300,Retail,Bengaluru,Karnataka,Phone
+C0301,Customer 0301,Corporate,Hyderabad,Telangana,Email
+C0302,Customer 0302,Corporate,Kochi,Kerala,Email
+C0303,Customer 0303,Retail,Mumbai,Maharashtra,App
+C0304,Customer 0304,Small Business,Bengaluru,Karnataka,Phone
+C0305,Customer 0305,Small Business,Kolkata,West Bengal,Marketplace
+C0306,Customer 0306,Small Business,Kochi,Kerala,Marketplace
+C0307,Customer 0307,Corporate,Jaipur,Rajasthan,App
+C0308,Customer 0308,Corporate,Mumbai,Maharashtra,Phone
+C0309,Customer 0309,Retail,Jaipur,Rajasthan,Phone
+C0310,Customer 0310,Corporate,Bengaluru,Karnataka,App
+C0311,Customer 0311,Small Business,Delhi,Delhi,Marketplace
+C0312,Customer 0312,Corporate,Chennai,Tamil Nadu,Marketplace
+C0313,Customer 0313,Retail,Kolkata,West Bengal,App
+C0314,Customer 0314,Corporate,Kochi,Kerala,Marketplace
+C0315,Customer 0315,Small Business,Delhi,Delhi,App
+C0316,Customer 0316,Corporate,Kolkata,West Bengal,Phone
+C0317,Customer 0317,Small Business,Mumbai,Maharashtra,App
+C0318,Customer 0318,Corporate,Mumbai,Maharashtra,Email
+C0319,Customer 0319,Small Business,Delhi,Delhi,App
+C0320,Customer 0320,Corporate,Jaipur,Rajasthan,Phone
+C0321,Customer 0321,Retail,Kolkata,West Bengal,Phone
+C0322,Customer 0322,Small Business,Kochi,Kerala,Marketplace
+C0323,Customer 0323,Corporate,Bengaluru,Karnataka,Email
+C0324,Customer 0324,Corporate,Kochi,Kerala,Email
+C0325,Customer 0325,Corporate,Hyderabad,Telangana,Phone
+C0326,Customer 0326,Corporate,Bengaluru,Karnataka,Marketplace
+C0327,Customer 0327,Small Business,Delhi,Delhi,App
+C0328,Customer 0328,Corporate,Bengaluru,Karnataka,App
+C0329,Customer 0329,Small Business,Delhi,Delhi,App
+C0330,Customer 0330,Retail,Kochi,Kerala,Email
+C0331,Customer 0331,Small Business,Mumbai,Maharashtra,Marketplace
+C0332,Customer 0332,Small Business,Mumbai,Maharashtra,Email
+C0333,Customer 0333,Retail,Jaipur,Rajasthan,Email
+C0334,Customer 0334,Retail,Kolkata,West Bengal,Marketplace
+C0335,Customer 0335,Retail,Chennai,Tamil Nadu,Marketplace
+C0336,Customer 0336,Corporate,Chennai,Tamil Nadu,Marketplace
+C0337,Customer 0337,Corporate,Delhi,Delhi,Phone
+C0338,Customer 0338,Small Business,Mumbai,Maharashtra,App
+C0339,Customer 0339,Retail,Hyderabad,Telangana,Phone
+C0340,Customer 0340,Small Business,Bengaluru,Karnataka,App
+C0341,Customer 0341,Corporate,Mumbai,Maharashtra,Phone
+C0342,Customer 0342,Corporate,Mumbai,Maharashtra,Marketplace
+C0343,Customer 0343,Corporate,Kolkata,West Bengal,Email
+C0344,Customer 0344,Corporate,Kolkata,West Bengal,Phone
+C0345,Customer 0345,Corporate,Bengaluru,Karnataka,Marketplace
+C0346,Customer 0346,Small Business,Pune,Maharashtra,App
+C0347,Customer 0347,Corporate,Pune,Maharashtra,Marketplace
+C0348,Customer 0348,Corporate,Mumbai,Maharashtra,App
+C0349,Customer 0349,Retail,Bengaluru,Karnataka,App
+C0350,Customer 0350,Small Business,Delhi,Delhi,Marketplace
+C0351,Customer 0351,Retail,Pune,Maharashtra,App
+C0352,Customer 0352,Retail,Pune,Maharashtra,Email
+C0353,Customer 0353,Corporate,Kolkata,West Bengal,Phone
+C0354,Customer 0354,Retail,Delhi,Delhi,Phone
+C0355,Customer 0355,Small Business,Pune,Maharashtra,Phone
+C0356,Customer 0356,Small Business,Bengaluru,Karnataka,Email
+C0357,Customer 0357,Corporate,Pune,Maharashtra,Email
+C0358,Customer 0358,Small Business,Delhi,Delhi,Phone
+C0359,Customer 0359,Corporate,Bengaluru,Karnataka,Marketplace
+C0360,Customer 0360,Retail,Jaipur,Rajasthan,Phone
+C0361,Customer 0361,Small Business,Hyderabad,Telangana,Marketplace
+C0362,Customer 0362,Small Business,Kochi,Kerala,Marketplace
+C0363,Customer 0363,Corporate,Hyderabad,Telangana,App
+C0364,Customer 0364,Small Business,Pune,Maharashtra,Marketplace
+C0365,Customer 0365,Corporate,Bengaluru,Karnataka,Email
+C0366,Customer 0366,Retail,Hyderabad,Telangana,App
+C0367,Customer 0367,Corporate,Kochi,Kerala,Email
+C0368,Customer 0368,Retail,Jaipur,Rajasthan,Marketplace
+C0369,Customer 0369,Retail,Kochi,Kerala,App
+C0370,Customer 0370,Small Business,Delhi,Delhi,Marketplace
+C0371,Customer 0371,Small Business,Jaipur,Rajasthan,Marketplace
+C0372,Customer 0372,Small Business,Bengaluru,Karnataka,Phone
+C0373,Customer 0373,Retail,Kolkata,West Bengal,Marketplace
+C0374,Customer 0374,Small Business,Mumbai,Maharashtra,Email
+C0375,Customer 0375,Small Business,Kolkata,West Bengal,Marketplace
+C0376,Customer 0376,Retail,Jaipur,Rajasthan,Phone
+C0377,Customer 0377,Retail,Chennai,Tamil Nadu,Marketplace
+C0378,Customer 0378,Retail,Kolkata,West Bengal,Email
+C0379,Customer 0379,Small Business,Mumbai,Maharashtra,Phone
+C0380,Customer 0380,Corporate,Jaipur,Rajasthan,Marketplace
+C0381,Customer 0381,Corporate,Kochi,Kerala,Phone
+C0382,Customer 0382,Small Business,Jaipur,Rajasthan,Email
+C0383,Customer 0383,Small Business,Kolkata,West Bengal,App
+C0384,Customer 0384,Retail,Pune,Maharashtra,Marketplace
+C0385,Customer 0385,Corporate,Mumbai,Maharashtra,App
+C0386,Customer 0386,Corporate,Mumbai,Maharashtra,Email
+C0387,Customer 0387,Small Business,Delhi,Delhi,Marketplace
+C0388,Customer 0388,Corporate,Chennai,Tamil Nadu,Marketplace
+C0389,Customer 0389,Retail,Mumbai,Maharashtra,App
+C0390,Customer 0390,Small Business,Bengaluru,Karnataka,Phone
+C0391,Customer 0391,Retail,Chennai,Tamil Nadu,Marketplace
+C0392,Customer 0392,Retail,Mumbai,Maharashtra,Phone
+C0393,Customer 0393,Small Business,Bengaluru,Karnataka,Phone
+C0394,Customer 0394,Retail,Mumbai,Maharashtra,Marketplace
+C0395,Customer 0395,Small Business,Hyderabad,Telangana,Email
+C0396,Customer 0396,Retail,Pune,Maharashtra,Phone
+C0397,Customer 0397,Corporate,Kochi,Kerala,Phone
+C0398,Customer 0398,Small Business,Bengaluru,Karnataka,Email
+C0399,Customer 0399,Retail,Hyderabad,Telangana,Marketplace
+C0400,Customer 0400,Small Business,Mumbai,Maharashtra,Marketplace
+C0401,Customer 0401,Retail,Chennai,Tamil Nadu,Marketplace
+C0402,Customer 0402,Retail,Chennai,Tamil Nadu,App
+C0403,Customer 0403,Retail,Kochi,Kerala,Email
+C0404,Customer 0404,Corporate,Kolkata,West Bengal,Marketplace
+C0405,Customer 0405,Small Business,Kochi,Kerala,Email
+C0406,Customer 0406,Small Business,Kolkata,West Bengal,Phone
+C0407,Customer 0407,Small Business,Chennai,Tamil Nadu,Marketplace
+C0408,Customer 0408,Small Business,Kolkata,West Bengal,Email
+C0409,Customer 0409,Corporate,Chennai,Tamil Nadu,App
+C0410,Customer 0410,Small Business,Jaipur,Rajasthan,Email
+C0411,Customer 0411,Small Business,Kolkata,West Bengal,App
+C0412,Customer 0412,Retail,Bengaluru,Karnataka,Marketplace
+C0413,Customer 0413,Retail,Hyderabad,Telangana,Phone
+C0414,Customer 0414,Small Business,Pune,Maharashtra,Marketplace
+C0415,Customer 0415,Small Business,Jaipur,Rajasthan,Marketplace
+C0416,Customer 0416,Small Business,Kolkata,West Bengal,App
+C0417,Customer 0417,Small Business,Bengaluru,Karnataka,Email
+C0418,Customer 0418,Small Business,Kochi,Kerala,Phone
+C0419,Customer 0419,Corporate,Jaipur,Rajasthan,Phone
+C0420,Customer 0420,Corporate,Jaipur,Rajasthan,App
+C0421,Customer 0421,Corporate,Jaipur,Rajasthan,Email
+C0422,Customer 0422,Corporate,Delhi,Delhi,Marketplace
+C0423,Customer 0423,Corporate,Pune,Maharashtra,Phone
+C0424,Customer 0424,Retail,Kolkata,West Bengal,Email
+C0425,Customer 0425,Retail,Bengaluru,Karnataka,App
+C0426,Customer 0426,Small Business,Bengaluru,Karnataka,Marketplace
+C0427,Customer 0427,Small Business,Hyderabad,Telangana,Email
+C0428,Customer 0428,Small Business,Kochi,Kerala,Marketplace
+C0429,Customer 0429,Corporate,Bengaluru,Karnataka,Marketplace
+C0430,Customer 0430,Small Business,Jaipur,Rajasthan,Email
+C0431,Customer 0431,Small Business,Pune,Maharashtra,Marketplace
+C0432,Customer 0432,Retail,Delhi,Delhi,Phone
+C0433,Customer 0433,Small Business,Hyderabad,Telangana,App
+C0434,Customer 0434,Retail,Mumbai,Maharashtra,Marketplace
+C0435,Customer 0435,Corporate,Kochi,Kerala,Email
+C0436,Customer 0436,Small Business,Pune,Maharashtra,Phone
+C0437,Customer 0437,Small Business,Jaipur,Rajasthan,Email
+C0438,Customer 0438,Retail,Pune,Maharashtra,Phone
+C0439,Customer 0439,Small Business,Pune,Maharashtra,Marketplace
+C0440,Customer 0440,Corporate,Delhi,Delhi,Email
+C0441,Customer 0441,Retail,Hyderabad,Telangana,App
+C0442,Customer 0442,Retail,Bengaluru,Karnataka,Email
+C0443,Customer 0443,Small Business,Bengaluru,Karnataka,Phone
+C0444,Customer 0444,Corporate,Jaipur,Rajasthan,App
+C0445,Customer 0445,Retail,Delhi,Delhi,Marketplace
+C0446,Customer 0446,Small Business,Pune,Maharashtra,Marketplace
+C0447,Customer 0447,Retail,Bengaluru,Karnataka,Phone
+C0448,Customer 0448,Small Business,Hyderabad,Telangana,Email
+C0449,Customer 0449,Corporate,Bengaluru,Karnataka,App
+C0450,Customer 0450,Corporate,Jaipur,Rajasthan,App
+C0451,Customer 0451,Corporate,Jaipur,Rajasthan,Phone
+C0452,Customer 0452,Retail,Kochi,Kerala,Marketplace
+C0453,Customer 0453,Retail,Jaipur,Rajasthan,Marketplace
+C0454,Customer 0454,Small Business,Kolkata,West Bengal,Marketplace
+C0455,Customer 0455,Retail,Chennai,Tamil Nadu,App
+C0456,Customer 0456,Retail,Chennai,Tamil Nadu,Phone
+C0457,Customer 0457,Retail,Pune,Maharashtra,Phone
+C0458,Customer 0458,Corporate,Pune,Maharashtra,Marketplace
+C0459,Customer 0459,Retail,Bengaluru,Karnataka,App
+C0460,Customer 0460,Retail,Jaipur,Rajasthan,Phone
+C0461,Customer 0461,Small Business,Jaipur,Rajasthan,Phone
+C0462,Customer 0462,Small Business,Kochi,Kerala,Marketplace
+C0463,Customer 0463,Corporate,Bengaluru,Karnataka,Email
+C0464,Customer 0464,Retail,Jaipur,Rajasthan,App
+C0465,Customer 0465,Corporate,Bengaluru,Karnataka,App
+C0466,Customer 0466,Small Business,Jaipur,Rajasthan,App
+C0467,Customer 0467,Retail,Pune,Maharashtra,App
+C0468,Customer 0468,Corporate,Chennai,Tamil Nadu,Phone
+C0469,Customer 0469,Small Business,Kolkata,West Bengal,Marketplace
+C0470,Customer 0470,Corporate,Bengaluru,Karnataka,Email
+C0471,Customer 0471,Corporate,Mumbai,Maharashtra,App
+C0472,Customer 0472,Retail,Kochi,Kerala,App
+C0473,Customer 0473,Small Business,Pune,Maharashtra,Marketplace
+C0474,Customer 0474,Corporate,Mumbai,Maharashtra,Phone
+C0475,Customer 0475,Small Business,Bengaluru,Karnataka,Email
+C0476,Customer 0476,Small Business,Kochi,Kerala,Phone
+C0477,Customer 0477,Corporate,Delhi,Delhi,Phone
+C0478,Customer 0478,Retail,Mumbai,Maharashtra,Phone
+C0479,Customer 0479,Retail,Pune,Maharashtra,Phone
+C0480,Customer 0480,Small Business,Hyderabad,Telangana,Email
+C0481,Customer 0481,Small Business,Hyderabad,Telangana,App
+C0482,Customer 0482,Small Business,Kolkata,West Bengal,App
+C0483,Customer 0483,Small Business,Delhi,Delhi,Marketplace
+C0484,Customer 0484,Corporate,Hyderabad,Telangana,Email
+C0485,Customer 0485,Corporate,Kolkata,West Bengal,Marketplace
+C0486,Customer 0486,Small Business,Pune,Maharashtra,Email
+C0487,Customer 0487,Small Business,Delhi,Delhi,Email
+C0488,Customer 0488,Corporate,Pune,Maharashtra,App
+C0489,Customer 0489,Retail,Chennai,Tamil Nadu,Marketplace
+C0490,Customer 0490,Retail,Pune,Maharashtra,Email
+C0491,Customer 0491,Corporate,Kochi,Kerala,App
+C0492,Customer 0492,Small Business,Kochi,Kerala,Email
+C0493,Customer 0493,Small Business,Kolkata,West Bengal,Phone
+C0494,Customer 0494,Small Business,Delhi,Delhi,App
+C0495,Customer 0495,Retail,Kochi,Kerala,Email
+C0496,Customer 0496,Retail,Kolkata,West Bengal,Marketplace
+C0497,Customer 0497,Small Business,Bengaluru,Karnataka,Phone
+C0498,Customer 0498,Retail,Chennai,Tamil Nadu,App
+C0499,Customer 0499,Small Business,Kolkata,West Bengal,Phone
+C0500,Customer 0500,Corporate,Delhi,Delhi,Marketplace
+C0501,Customer 0501,Corporate,Jaipur,Rajasthan,Marketplace
+C0502,Customer 0502,Small Business,Chennai,Tamil Nadu,Marketplace
+C0503,Customer 0503,Corporate,Bengaluru,Karnataka,Email
+C0504,Customer 0504,Small Business,Kochi,Kerala,App
+C0505,Customer 0505,Corporate,Pune,Maharashtra,Phone
+C0506,Customer 0506,Retail,Delhi,Delhi,Phone
+C0507,Customer 0507,Corporate,Delhi,Delhi,App
+C0508,Customer 0508,Small Business,Hyderabad,Telangana,Email
+C0509,Customer 0509,Small Business,Pune,Maharashtra,App
+C0510,Customer 0510,Retail,Delhi,Delhi,Email
+C0511,Customer 0511,Small Business,Jaipur,Rajasthan,Marketplace
+C0512,Customer 0512,Corporate,Chennai,Tamil Nadu,Marketplace
+C0513,Customer 0513,Retail,Hyderabad,Telangana,Marketplace
+C0514,Customer 0514,Retail,Kolkata,West Bengal,Phone
+C0515,Customer 0515,Retail,Hyderabad,Telangana,Email
+C0516,Customer 0516,Retail,Pune,Maharashtra,Email
+C0517,Customer 0517,Small Business,Delhi,Delhi,Phone
+C0518,Customer 0518,Retail,Jaipur,Rajasthan,Phone
+C0519,Customer 0519,Small Business,Hyderabad,Telangana,Phone
+C0520,Customer 0520,Retail,Kolkata,West Bengal,App
+C0521,Customer 0521,Small Business,Delhi,Delhi,Phone
+C0522,Customer 0522,Small Business,Kolkata,West Bengal,Marketplace
+C0523,Customer 0523,Retail,Kolkata,West Bengal,Phone
+C0524,Customer 0524,Corporate,Pune,Maharashtra,Phone
+C0525,Customer 0525,Small Business,Delhi,Delhi,App
+C0526,Customer 0526,Corporate,Kolkata,West Bengal,App
+C0527,Customer 0527,Small Business,Kochi,Kerala,App
+C0528,Customer 0528,Retail,Hyderabad,Telangana,Phone
+C0529,Customer 0529,Retail,Pune,Maharashtra,App
+C0530,Customer 0530,Small Business,Delhi,Delhi,Email
+C0531,Customer 0531,Retail,Kochi,Kerala,Marketplace
+C0532,Customer 0532,Retail,Bengaluru,Karnataka,Marketplace
+C0533,Customer 0533,Small Business,Kolkata,West Bengal,Phone
+C0534,Customer 0534,Retail,Jaipur,Rajasthan,Phone
+C0535,Customer 0535,Corporate,Kolkata,West Bengal,Email
+C0536,Customer 0536,Retail,Jaipur,Rajasthan,App
+C0537,Customer 0537,Corporate,Kochi,Kerala,Phone
+C0538,Customer 0538,Retail,Jaipur,Rajasthan,Marketplace
+C0539,Customer 0539,Retail,Mumbai,Maharashtra,Marketplace
+C0540,Customer 0540,Small Business,Bengaluru,Karnataka,Marketplace
+C0541,Customer 0541,Retail,Hyderabad,Telangana,Email
+C0542,Customer 0542,Corporate,Pune,Maharashtra,Phone
+C0543,Customer 0543,Corporate,Kolkata,West Bengal,Email
+C0544,Customer 0544,Retail,Bengaluru,Karnataka,Marketplace
+C0545,Customer 0545,Retail,Mumbai,Maharashtra,App
+C0546,Customer 0546,Corporate,Bengaluru,Karnataka,Phone
+C0547,Customer 0547,Retail,Pune,Maharashtra,Email
+C0548,Customer 0548,Corporate,Mumbai,Maharashtra,App
+C0549,Customer 0549,Retail,Bengaluru,Karnataka,App
+C0550,Customer 0550,Retail,Kochi,Kerala,Phone
+C0551,Customer 0551,Corporate,Hyderabad,Telangana,App
+C0552,Customer 0552,Small Business,Chennai,Tamil Nadu,Marketplace
+C0553,Customer 0553,Small Business,Mumbai,Maharashtra,App
+C0554,Customer 0554,Small Business,Hyderabad,Telangana,Email
+C0555,Customer 0555,Corporate,Kochi,Kerala,Email
+C0556,Customer 0556,Small Business,Kochi,Kerala,Email
+C0557,Customer 0557,Corporate,Jaipur,Rajasthan,Email
+C0558,Customer 0558,Corporate,Jaipur,Rajasthan,Marketplace
+C0559,Customer 0559,Corporate,Chennai,Tamil Nadu,Email
+C0560,Customer 0560,Retail,Delhi,Delhi,Email
+C0561,Customer 0561,Retail,Delhi,Delhi,Email
+C0562,Customer 0562,Small Business,Delhi,Delhi,Marketplace
+C0563,Customer 0563,Small Business,Hyderabad,Telangana,App
+C0564,Customer 0564,Small Business,Kolkata,West Bengal,Phone
+C0565,Customer 0565,Retail,Hyderabad,Telangana,App
+C0566,Customer 0566,Corporate,Chennai,Tamil Nadu,Phone
+C0567,Customer 0567,Retail,Chennai,Tamil Nadu,Email
+C0568,Customer 0568,Corporate,Delhi,Delhi,App
+C0569,Customer 0569,Corporate,Kochi,Kerala,Marketplace
+C0570,Customer 0570,Small Business,Chennai,Tamil Nadu,Phone
+C0571,Customer 0571,Corporate,Pune,Maharashtra,Email
+C0572,Customer 0572,Corporate,Delhi,Delhi,Email
+C0573,Customer 0573,Corporate,Delhi,Delhi,App
+C0574,Customer 0574,Corporate,Kolkata,West Bengal,Marketplace
+C0575,Customer 0575,Corporate,Hyderabad,Telangana,App
+C0576,Customer 0576,Small Business,Delhi,Delhi,Marketplace
+C0577,Customer 0577,Small Business,Bengaluru,Karnataka,App
+C0578,Customer 0578,Corporate,Bengaluru,Karnataka,Phone
+C0579,Customer 0579,Corporate,Kochi,Kerala,Marketplace
+C0580,Customer 0580,Retail,Bengaluru,Karnataka,Marketplace
+C0581,Customer 0581,Corporate,Pune,Maharashtra,App
+C0582,Customer 0582,Retail,Jaipur,Rajasthan,App
+C0583,Customer 0583,Corporate,Delhi,Delhi,Email
+C0584,Customer 0584,Small Business,Delhi,Delhi,App
+C0585,Customer 0585,Small Business,Pune,Maharashtra,Email
+C0586,Customer 0586,Small Business,Bengaluru,Karnataka,App
+C0587,Customer 0587,Small Business,Delhi,Delhi,Phone
+C0588,Customer 0588,Retail,Chennai,Tamil Nadu,App
+C0589,Customer 0589,Retail,Chennai,Tamil Nadu,Email
+C0590,Customer 0590,Small Business,Mumbai,Maharashtra,Marketplace
+C0591,Customer 0591,Corporate,Delhi,Delhi,Email
+C0592,Customer 0592,Small Business,Hyderabad,Telangana,App
+C0593,Customer 0593,Corporate,Delhi,Delhi,App
+C0594,Customer 0594,Small Business,Bengaluru,Karnataka,Phone
+C0595,Customer 0595,Corporate,Kochi,Kerala,App
+C0596,Customer 0596,Small Business,Delhi,Delhi,Marketplace
+C0597,Customer 0597,Retail,Mumbai,Maharashtra,Email
+C0598,Customer 0598,Corporate,Hyderabad,Telangana,App
+C0599,Customer 0599,Retail,Kochi,Kerala,Marketplace
+C0600,Customer 0600,Small Business,Pune,Maharashtra,App

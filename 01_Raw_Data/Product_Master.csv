@@ -1,0 +1,16 @@
+﻿Product_ID,Product_Name,Category,Subcategory,List_Price_INR,Unit_Cost_INR
+P001,Wireless Mouse,Electronics,Accessories,599,310
+P002,Mechanical Keyboard,Electronics,Accessories,2499,1450
+P003,USB-C Hub,Electronics,Accessories,1899,980
+P004,Bluetooth Speaker,Electronics,Audio,3299,1900
+P005,Notebook Set,stationery ,Notebooks,249,105
+P006,Gel Pen Pack,stationery ,Writing,149,55
+P007,Desk Lamp,Home & Office,Lighting,1199,620
+P008,Office Chair,Home & Office,Furniture,7499,5100
+P009,Water Bottle,Lifestyle,Drinkware,499,210
+P010,Backpack,Lifestyle,Bags,1599,850
+P011,Phone Stand,Electronics,Accessories,399,145
+P012,Monitor 24-inch,Electronics,Displays,8999,6500
+P013,Sticky Notes,stationery ,Office Supplies,99,32
+P014,Power Bank,Electronics,Mobile Accessories,2199,1320
+P015,Desk Organizer,Home & Office,Office Supplies,799,390

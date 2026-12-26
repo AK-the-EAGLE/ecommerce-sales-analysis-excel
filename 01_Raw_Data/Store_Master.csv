@@ -1,0 +1,10 @@
+﻿Store_ID,City,State,Region
+S01,Chennai,Tamil Nadu,south 
+S02,Bengaluru,Karnataka,south 
+S03,Hyderabad,Telangana,south 
+S04,Mumbai,Maharashtra,West
+S05,Pune,Maharashtra,West
+S06,Delhi,Delhi,North
+S07,Jaipur,Rajasthan,North
+S08,Kolkata,West Bengal,East
+S09,Kochi,Kerala,south 
