@@ -2,6 +2,10 @@
 
 An end-to-end Excel data analytics project analysing 2025 e-commerce order data across nine Indian cities. The project uses **Power Query**, **Power Pivot**, **DAX**, PivotTables and an interactive Excel dashboard.
 
+## 📊 Dashboard Preview
+
+![E-commerce Sales Analytics Dashboard](03_Dashboard/Analysis_Dashboard.png)
+
 ## Business objective
 
 Build a reliable, refreshable reporting dataset from 12 monthly order exports, investigate source-data quality issues, and answer practical business questions about sales performance.
